@@ -1,16 +1,51 @@
-# React + Vite
+# React Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive weather dashboard built using React JS and public APIs.
 
-Currently, two official plugins are available:
+## Project Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project demonstrates API integration in a React JS application. Users can enter a city name and retrieve current weather information using the Open-Meteo API.
 
-## React Compiler
+The application uses the Open-Meteo Geocoding API to obtain the latitude and longitude of a city and then uses the Open-Meteo Weather API to retrieve current weather information.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the Oxlint configuration
+- Search weather by city
+- Real-time weather data from a public API
+- Temperature display
+- Humidity information
+- Wind speed information
+- Weather condition display
+- Loading state
+- Error handling
+- Responsive design
+- Reusable React components
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Technologies Used
+
+- React JS
+- JavaScript
+- Vite
+- HTML5
+- CSS3
+- Fetch API
+- Open-Meteo API
+
+## Project Structure
+
+```text
+react-weather-app/
+│
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── SearchBar.jsx
+│   │   └── WeatherCard.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── package.json
+├── package-lock.json
+└── vite.config.js
